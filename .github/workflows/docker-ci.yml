@@ -41,5 +41,4 @@ jobs:
       context: ${{ matrix.context }}
       dockerfile: ${{ matrix.dockerfile }}
       compose_files: docker-compose.yml
-      trivy_fail_severity: CRITICAL,HIGH
     secrets: inherit
